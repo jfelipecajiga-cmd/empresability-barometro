@@ -3,8 +3,9 @@
     "name": "Barómetro Iberoamericano de Responsabilidad Social y Sostenibilidad",
     "brand": "Empresability",
     "official_cycle": "2026",
-    "synced_at": "2026-12-18T22:06:40Z",
-    "formula": "geometric_weighted_v1",
+    "synced_at": "2026-12-18T22:36:40Z",
+    "formula": "geometric_weighted_v2",
+    "methodology_version": "2.0",
     "weights": {
       "human": 0.2,
       "climate": 0.25,
@@ -12,184 +13,204 @@
       "inclusion": 0.2,
       "governance": 0.2
     },
-    "data_classification": "mixed_pilot_with_preliminary_estimates",
-    "wave_1": {
-      "status": "published_preliminary_estimate",
-      "countries": [
-        "ARG",
-        "PER",
-        "CRI",
-        "URY"
-      ],
-      "source_file": "barometer-draft-wave1.json",
-      "source_blob_sha": "e5055401330692fd4399a5c1e2b6997487f0260a",
-      "source_draft_synced_at": "2026-12-18T18:42:00Z",
-      "methodology_note": "Línea base preliminar/estimada, sujeta a auditoría posterior. Los cinco pilares, el índice, la variación interanual y la cobertura de estos cuatro países proceden de estimaciones internas de prueba, no de fuentes externas cerradas. El índice se concilia por media geométrica ponderada; `last_source_update` corresponde al corte del borrador técnico, no a una publicación externa verificada. Los cinco países previamente activos se preservan íntegros, en conciliación de datos base."
-    }
+    "data_classification": "reference_index_official_source_observations",
+    "reference_year_min": 2019,
+    "reference_year_max": 2025,
+    "reference_period_note": "2019–2025; escolaridad: edición HDR 2026, año 2025 o último disponible. Circularidad 2019; energía renovable 2021. No es medición de 2026.",
+    "source_lastupdated": "2026-12-16",
+    "source_lastupdated_scope": "World Development Indicators (7 series); no fecha única para todas las fuentes",
+    "coverage_definition": "10 observaciones verificadas / 10 indicadores; no mide exhaustividad temática ni certidumbre.",
+    "delta_note": "No disponible: primer corte 2.0, no comparable con piloto; no existe corte anterior íntegro de la misma edición verificado.",
+    "audit_snapshot": "audit/barometer-v2-2026-12-18.json",
+    "historical_pilot": "barometer-pilot-2026-12-18.json",
+    "source_note": "Estimaciones de fuentes oficiales (ILO, WGI, UNEP, HDRO) se conservan como tales. No son estimaciones internas."
   },
   "pulse": {
     "label": "Pulso climático / operativo",
-    "value": "Seguimiento activo",
-    "source_release_date": "2026-12-18",
-    "note": "Señal de alta frecuencia; no altera el ranking anual oficial."
+    "value": "Fuente específica en verificación",
+    "source_release_date": null,
+    "note": "No existe publicación específica comprobada para esta señal; se mantiene separada del índice. Contexto global en vivo independiente."
   },
   "countries": [
     {
       "code": "MEX",
       "name": "México",
       "region": "Iberoamérica",
-      "official_index": 64.2,
-      "delta_yoy": 1.1,
-      "coverage_pct": 92,
+      "official_index": 51.2,
+      "delta_yoy": null,
+      "coverage_pct": 100,
       "pillars": {
-        "human": 68,
-        "climate": 57.5,
-        "circularity": 59,
-        "inclusion": 66.4,
-        "governance": 70.8
+        "human": 75.2,
+        "climate": 33.9,
+        "circularity": 65.7,
+        "inclusion": 72.3,
+        "governance": 34.2
       },
-      "last_source_update": "2026-11-30",
+      "last_source_update": null,
+      "reference_year_min": 2019,
+      "reference_year_max": 2025,
+      "status": "source_verified",
       "empresability_focus": "Cadena de Suministro y Estrés Hídrico"
     },
     {
       "code": "ESP",
       "name": "España",
       "region": "Iberoamérica",
-      "official_index": 74.6,
-      "delta_yoy": 0.8,
-      "coverage_pct": 96,
+      "official_index": 69.1,
+      "delta_yoy": null,
+      "coverage_pct": 100,
       "pillars": {
-        "human": 81.2,
-        "climate": 68.4,
-        "circularity": 70.1,
-        "inclusion": 75,
-        "governance": 79.3
+        "human": 85.8,
+        "climate": 43.6,
+        "circularity": 80.7,
+        "inclusion": 90.3,
+        "governance": 67.1
       },
-      "last_source_update": "2026-11-30",
+      "last_source_update": null,
+      "reference_year_min": 2019,
+      "reference_year_max": 2025,
+      "status": "source_verified",
       "empresability_focus": "Innovación Ambiental y Circularidad"
     },
     {
       "code": "COL",
       "name": "Colombia",
       "region": "Iberoamérica",
-      "official_index": 62.8,
-      "delta_yoy": 0.6,
-      "coverage_pct": 88,
+      "official_index": 59.7,
+      "delta_yoy": null,
+      "coverage_pct": 100,
       "pillars": {
-        "human": 66.5,
-        "climate": 64,
-        "circularity": 56.2,
-        "inclusion": 61.4,
-        "governance": 66.1
+        "human": 76.2,
+        "climate": 48.5,
+        "circularity": 66.9,
+        "inclusion": 73.8,
+        "governance": 45
       },
-      "last_source_update": "2026-10-31",
+      "last_source_update": null,
+      "reference_year_min": 2019,
+      "reference_year_max": 2025,
+      "status": "source_verified",
       "empresability_focus": "Cultura y Talento Consciente"
     },
     {
       "code": "CHL",
       "name": "Chile",
       "region": "Iberoamérica",
-      "official_index": 71.1,
-      "delta_yoy": 1.3,
-      "coverage_pct": 94,
+      "official_index": 64,
+      "delta_yoy": null,
+      "coverage_pct": 100,
       "pillars": {
-        "human": 77,
-        "climate": 65.2,
-        "circularity": 64.8,
-        "inclusion": 71.5,
-        "governance": 77.9
+        "human": 87.9,
+        "climate": 42.4,
+        "circularity": 51.2,
+        "inclusion": 84.6,
+        "governance": 70
       },
-      "last_source_update": "2026-11-15",
+      "last_source_update": null,
+      "reference_year_min": 2019,
+      "reference_year_max": 2025,
+      "status": "source_verified",
       "empresability_focus": "Gobernanza y Liderazgo Responsable"
     },
     {
       "code": "BRA",
       "name": "Brasil",
       "region": "Iberoamérica",
-      "official_index": 65.4,
-      "delta_yoy": 0.9,
-      "coverage_pct": 90,
+      "official_index": 58.6,
+      "delta_yoy": null,
+      "coverage_pct": 100,
       "pillars": {
-        "human": 69.1,
-        "climate": 62.7,
-        "circularity": 60.5,
-        "inclusion": 65,
-        "governance": 70.2
+        "human": 72.1,
+        "climate": 54.7,
+        "circularity": 47.3,
+        "inclusion": 78.6,
+        "governance": 45.5
       },
-      "last_source_update": "2026-11-20",
+      "last_source_update": null,
+      "reference_year_min": 2019,
+      "reference_year_max": 2025,
+      "status": "source_verified",
       "empresability_focus": "Cadena de Suministro y Valor Compartido"
     },
     {
       "code": "ARG",
       "name": "Argentina",
       "region": "Iberoamérica",
-      "status": "preliminary_estimate",
-      "official_index": 65.2,
-      "delta_yoy": 0.5,
-      "coverage_pct": 85,
+      "official_index": 56,
+      "delta_yoy": null,
+      "coverage_pct": 100,
       "pillars": {
-        "human": 71,
-        "climate": 61.5,
-        "circularity": 60,
-        "inclusion": 67.5,
-        "governance": 66
+        "human": 79.3,
+        "climate": 33.2,
+        "circularity": 62,
+        "inclusion": 81.4,
+        "governance": 48.6
       },
-      "last_source_update": "2026-12-18",
-      "empresability_focus": "Resiliencia Operativa y Transición Energética (Preliminar)"
+      "last_source_update": null,
+      "reference_year_min": 2019,
+      "reference_year_max": 2025,
+      "status": "source_verified",
+      "empresability_focus": "Resiliencia Operativa y Transición Energética"
     },
     {
       "code": "PER",
       "name": "Perú",
       "region": "Iberoamérica",
-      "status": "preliminary_estimate",
-      "official_index": 61,
-      "delta_yoy": 0.4,
-      "coverage_pct": 82,
+      "official_index": 56.7,
+      "delta_yoy": null,
+      "coverage_pct": 100,
       "pillars": {
-        "human": 64.5,
-        "climate": 60,
-        "circularity": 57.5,
-        "inclusion": 60.5,
-        "governance": 62
+        "human": 76.9,
+        "climate": 45.7,
+        "circularity": 52.7,
+        "inclusion": 81.2,
+        "governance": 40.3
       },
-      "last_source_update": "2026-12-18",
-      "empresability_focus": "Sostenibilidad Minera y Cadenas Regionales (Preliminar)"
+      "last_source_update": null,
+      "reference_year_min": 2019,
+      "reference_year_max": 2025,
+      "status": "source_verified",
+      "empresability_focus": "Sostenibilidad Minera y Cadenas Regionales"
     },
     {
       "code": "CRI",
       "name": "Costa Rica",
       "region": "Iberoamérica",
-      "status": "preliminary_estimate",
-      "official_index": 72.9,
-      "delta_yoy": 1,
-      "coverage_pct": 91,
+      "official_index": 67.1,
+      "delta_yoy": null,
+      "coverage_pct": 100,
       "pillars": {
-        "human": 76,
-        "climate": 74.5,
-        "circularity": 66.5,
-        "inclusion": 72,
-        "governance": 74
+        "human": 78.3,
+        "climate": 55.6,
+        "circularity": 64.8,
+        "inclusion": 76.9,
+        "governance": 65.3
       },
-      "last_source_update": "2026-12-18",
-      "empresability_focus": "Descarbonización y Liderazgo Verde (Preliminar)"
+      "last_source_update": null,
+      "reference_year_min": 2019,
+      "reference_year_max": 2025,
+      "status": "source_verified",
+      "empresability_focus": "Descarbonización y Liderazgo Verde"
     },
     {
       "code": "URY",
       "name": "Uruguay",
       "region": "Iberoamérica",
-      "status": "preliminary_estimate",
-      "official_index": 74.1,
-      "delta_yoy": 0.9,
-      "coverage_pct": 93,
+      "official_index": 72.9,
+      "delta_yoy": null,
+      "coverage_pct": 100,
       "pillars": {
-        "human": 78.5,
-        "climate": 73,
-        "circularity": 65,
-        "inclusion": 74.5,
-        "governance": 78
+        "human": 77.8,
+        "climate": 64.6,
+        "circularity": 62.2,
+        "inclusion": 85,
+        "governance": 76.8
       },
-      "last_source_update": "2026-12-18",
-      "empresability_focus": "Matriz Renovable y Gobernanza Institucional (Preliminar)"
+      "last_source_update": null,
+      "reference_year_min": 2019,
+      "reference_year_max": 2025,
+      "status": "source_verified",
+      "empresability_focus": "Matriz Renovable y Gobernanza Institucional"
     }
   ]
 }
