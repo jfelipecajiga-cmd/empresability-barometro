@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "name": "Barómetro Iberoamericano — Borrador Técnico Ola 1",
+    "brand": "Empresability",
+    "official_cycle": "2026",
+    "data_classification": "preliminary_draft_internal_only",
+    "synced_at": "2026-12-18T18:42:00Z",
+    "formula": "geometric_weighted_v1",
+    "weights": {
+      "human": 0.2,
+      "climate": 0.25,
+      "circularity": 0.15,
+      "inclusion": 0.2,
+      "governance": 0.2
+    }
+  },
+  "countries": [
+    {
+      "code": "ARG",
+      "name": "Argentina",
+      "region": "Iberoamérica",
+      "status": "preliminary_draft",
+      "official_index": 65.2,
+      "delta_yoy": 0.5,
+      "coverage_pct": 85,
+      "pillars": { "human": 71.0, "climate": 61.5, "circularity": 60.0, "inclusion": 67.5, "governance": 66.0 },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "Resiliencia Operativa y Transición Energética (Borrador)"
+    },
+    {
+      "code": "PER",
+      "name": "Perú",
+      "region": "Iberoamérica",
+      "status": "preliminary_draft",
+      "official_index": 61.0,
+      "delta_yoy": 0.4,
+      "coverage_pct": 82,
+      "pillars": { "human": 64.5, "climate": 60.0, "circularity": 57.5, "inclusion": 60.5, "governance": 62.0 },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "Sostenibilidad Minera y Cadenas Regionales (Borrador)"
+    },
+    {
+      "code": "CRI",
+      "name": "Costa Rica",
+      "region": "Iberoamérica",
+      "status": "preliminary_draft",
+      "official_index": 72.9,
+      "delta_yoy": 1.0,
+      "coverage_pct": 91,
+      "pillars": { "human": 76.0, "climate": 74.5, "circularity": 66.5, "inclusion": 72.0, "governance": 74.0 },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "Descarbonización y Liderazgo Verde (Borrador)"
+    },
+    {
+      "code": "URY",
+      "name": "Uruguay",
+      "region": "Iberoamérica",
+      "status": "preliminary_draft",
+      "official_index": 74.1,
+      "delta_yoy": 0.9,
+      "coverage_pct": 93,
+      "pillars": { "human": 78.5, "climate": 73.0, "circularity": 65.0, "inclusion": 74.5, "governance": 78.0 },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "Matriz Renovable y Gobernanza Institucional (Borrador)"
+    }
+  ]
+}
