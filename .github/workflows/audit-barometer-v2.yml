@@ -1,0 +1,25 @@
+name: Audit Barometer v2 (candidate only)
+on:
+  push:
+    branches: ['audit/barometer-v2']
+    paths: ['scripts/audit_v2.py', '.github/workflows/audit-barometer-v2.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Fetch official sources and verify candidate
+        run: python scripts/audit_v2.py
+      - name: Retain reproducible evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: barometer-v2-audit
+          path: audit-v2.json
+          if-no-files-found: error
