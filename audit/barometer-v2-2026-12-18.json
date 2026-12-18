@@ -1,0 +1,1027 @@
+{
+  "version": "2.0",
+  "countries_order": [
+    "ARG",
+    "BRA",
+    "CHL",
+    "COL",
+    "CRI",
+    "ESP",
+    "MEX",
+    "PER",
+    "URY"
+  ],
+  "wb_dataset_lastupdated": "2026-12-16",
+  "wb": {
+    "life": {
+      "id": "SP.DYN.LE00.IN",
+      "year": 2024,
+      "previous": [
+        77.395,
+        75.848,
+        81.167,
+        77.725,
+        80.799,
+        83.9341463414634,
+        75.069,
+        77.74,
+        78.138
+      ],
+      "current": [
+        77.543,
+        76.023,
+        81.359,
+        77.913,
+        80.996,
+        83.8878048780488,
+        75.264,
+        77.941,
+        78.287
+      ],
+      "unit": "years"
+    },
+    "carbon": {
+      "id": "EN.GHG.CO2.RT.GDP.PP.KD",
+      "year": 2024,
+      "previous": [
+        0.153126462032461,
+        0.119208629752441,
+        0.132335641320536,
+        0.096357138920055,
+        0.0601278767635609,
+        0.0966761802168337,
+        0.167629464799309,
+        0.125327977017273,
+        0.0777317789575813
+      ],
+      "current": [
+        0.14983854093127,
+        0.117963644694435,
+        0.130087429063361,
+        0.0972740788390238,
+        0.0597560055774536,
+        0.092868209408302,
+        0.165355172798726,
+        0.128860104312009,
+        0.0798634838574184
+      ],
+      "unit": "kg CO2e/2021 PPP $"
+    },
+    "renewable": {
+      "id": "EG.FEC.RNEW.ZS",
+      "year": 2021,
+      "previous": [
+        9.8,
+        50,
+        26.7,
+        32,
+        36.4,
+        19.3,
+        12.3,
+        31.6,
+        61.2
+      ],
+      "current": [
+        9.2,
+        46.5,
+        24.2,
+        29.7,
+        34.2,
+        19,
+        13,
+        30.6,
+        57.8
+      ],
+      "unit": "% final energy"
+    },
+    "labor": {
+      "id": "SL.TLF.CACT.FM.ZS",
+      "year": 2025,
+      "previous": [
+        72.8462149395979,
+        72.791500230972,
+        73.2917702273011,
+        68.1751074319158,
+        65.8230384929212,
+        84.7972326723203,
+        61.4051673897559,
+        80.2905539070227,
+        77.9547496528629
+      ],
+      "current": [
+        73.2163040899767,
+        72.7957912526748,
+        73.5287166154573,
+        68.2009142072027,
+        65.9628451019179,
+        84.8867105897477,
+        61.5330748382244,
+        80.4303202670953,
+        78.0051499339228
+      ],
+      "unit": "% female/male participation"
+    },
+    "internet": {
+      "id": "IT.NET.USER.ZS",
+      "year": 2024,
+      "previous": [
+        89.22897166,
+        84.15060238,
+        94.45742345,
+        77.33686322,
+        85.39514799,
+        95.44564516,
+        81.18318755,
+        79.48484477,
+        90.92590332
+      ],
+      "current": [
+        89.66715228,
+        84.46347227,
+        95.590243,
+        79.34543299,
+        87.85528605,
+        95.7574516,
+        83.12233799,
+        81.95705992,
+        91.99109007
+      ],
+      "unit": "% population"
+    },
+    "corruption": {
+      "id": "GOV_WGI_CC_SC",
+      "year": 2025,
+      "previous": [
+        41.4854795,
+        40.0584954,
+        71.0890616,
+        42.3503719,
+        61.8341927,
+        62.6486442,
+        29.3815441,
+        33.7059337,
+        79.0649127
+      ],
+      "current": [
+        40.2551758,
+        40.356213,
+        70.2169619,
+        41.8189955,
+        62.0398333,
+        61.2051538,
+        29.0321107,
+        32.8069534,
+        79.4342553
+      ],
+      "unit": "score 0–100"
+    },
+    "law": {
+      "id": "GOV_WGI_RL_SC",
+      "year": 2025,
+      "previous": [
+        54.3981987,
+        50.5567512,
+        70.1858521,
+        49.2940147,
+        68.2626888,
+        73.5917513,
+        40.2631224,
+        50.1051553,
+        74.1172302
+      ],
+      "current": [
+        56.9442574,
+        50.6314613,
+        69.8440507,
+        48.2793409,
+        68.5642581,
+        72.9583349,
+        39.383057,
+        47.7804439,
+        74.1123676
+      ],
+      "unit": "score 0–100"
+    }
+  },
+  "wb_queries": [
+    "https://api.worldbank.org/v2/country/ARG;PER;CRI;URY;MEX;ESP;COL;CHL;BRA/indicator/SP.DYN.LE00.IN?date=2020:2025&format=json&per_page=100",
+    "https://api.worldbank.org/v2/country/ARG;PER;CRI;URY;MEX;ESP;COL;CHL;BRA/indicator/SE.SEC.CMPT.LO.ZS;EN.GHG.CO2.RT.GDP.PP.KD;EG.FEC.RNEW.ZS;SL.TLF.CACT.FM.ZS;IT.NET.USER.ZS;GOV_WGI_CC_SC;GOV_WGI_RL_SC?source=2&date=2020:2025&format=json&per_page=500"
+  ],
+  "school": {
+    "year": 2025,
+    "year_qualification": "2025 or latest available per HDR 2026 table footnote a",
+    "current": [
+      10.5,
+      8.7,
+      12.2,
+      9.5,
+      9.4,
+      11,
+      9.8,
+      9.7,
+      9.9
+    ],
+    "unit": "mean years of schooling, age 25+",
+    "url": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf",
+    "source": "UNDP HDR 2026 Table 1, column 4"
+  },
+  "gdp": {
+    "previous": [
+      1222075.3,
+      3692978.21,
+      538444.73,
+      838520.89,
+      114376.18,
+      2167186.48,
+      2740344.22,
+      490718.32,
+      101014.3
+    ],
+    "current": [
+      1197623.27,
+      3738061.27,
+      541913.52,
+      865243.34,
+      117473.64,
+      2209688.88,
+      2729583.15,
+      501713.51,
+      101952.06
+    ],
+    "unit": "millions constant 2021 PPP USD",
+    "year": 2019,
+    "urls": [
+      "https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?end=2018&start=2010&view=chart",
+      "https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?end=2019"
+    ]
+  },
+  "material": {
+    "year": 2019,
+    "previous_year": 2018,
+    "unit": "tonnes",
+    "source": "UNEP IRP Global Material Flows Database; archived 1970–2019 release 2022-03-30 (CC BY 4.0)",
+    "url": "https://energydata.info/dataset/world-unep-irp-global-material-flows-database/resource/cb390844-66ec-4559-ac1a-e153bb94ee98",
+    "api": "https://energydata.info/api/3/action/datastore_search?resource_id=cb390844-66ec-4559-ac1a-e153bb94ee98",
+    "categories": {
+      "DMC": [
+        "Biomass",
+        "Excavated earthen materials (including soil) nec",
+        "Fossil fuels",
+        "Metal ores",
+        "Mixed and complex products nec.",
+        "Non-metallic minerals",
+        "Products from biomass",
+        "Products from fossil fuels",
+        "Products from metals",
+        "Products from non-metallic minerals",
+        "Waste for final treatment and disposal"
+      ],
+      "RMC": [
+        "Biomass",
+        "Fossil fuels",
+        "Metal ores",
+        "Non-metallic minerals"
+      ]
+    },
+    "flows": {
+      "ARG": {
+        "DMC": [
+          [
+            507842581,
+            0,
+            63954632,
+            47119148,
+            4669480,
+            164284903,
+            -4772288,
+            1543726,
+            1345584,
+            584097,
+            -910
+          ],
+          [
+            490530187,
+            0,
+            59625460,
+            44357906,
+            1866054,
+            169295943,
+            -5363624,
+            379048,
+            739332,
+            253526,
+            -1055
+          ]
+        ],
+        "RMC": [
+          [
+            396258200,
+            90147380,
+            66818480,
+            195545600
+          ],
+          [
+            376993900,
+            79888410,
+            59736810,
+            191396100
+          ]
+        ]
+      },
+      "BRA": {
+        "DMC": [
+          [
+            2736315234,
+            0,
+            142676598,
+            223016473,
+            41311698,
+            1074657031,
+            -10414936,
+            16370218,
+            292598,
+            6566814,
+            4962
+          ],
+          [
+            2800431899,
+            0,
+            137515309,
+            282794421,
+            10367914,
+            1125023357,
+            -10672688,
+            19301664,
+            278237,
+            6985399,
+            7291
+          ]
+        ],
+        "RMC": [
+          [
+            2547461000,
+            140601700,
+            153491600,
+            987636800
+          ],
+          [
+            2621158000,
+            145347900,
+            167169700,
+            1049043000
+          ]
+        ]
+      },
+      "CHL": {
+        "DMC": [
+          [
+            59580472,
+            0,
+            26346207,
+            841683859,
+            2080407,
+            53339780,
+            671501,
+            8845162,
+            1226678,
+            7650253,
+            16428
+          ],
+          [
+            61068302,
+            0,
+            29795345,
+            858745237,
+            4170643,
+            54514494,
+            745317,
+            8787643,
+            1082209,
+            7679222,
+            31373
+          ]
+        ],
+        "RMC": [
+          [
+            61325950,
+            41463460,
+            61608740,
+            85091400
+          ],
+          [
+            60229050,
+            40165660,
+            69569700,
+            85973140
+          ]
+        ]
+      },
+      "COL": {
+        "DMC": [
+          [
+            224541357,
+            0,
+            20899098,
+            10893443,
+            6508255,
+            104649059,
+            1509694,
+            372323,
+            753739,
+            3279438,
+            -253
+          ],
+          [
+            224905645,
+            0,
+            36684068,
+            11140253,
+            10488729,
+            110400921,
+            1497917,
+            381619,
+            826255,
+            4017909,
+            -235
+          ]
+        ],
+        "RMC": [
+          [
+            228916200,
+            51618500,
+            21979400,
+            134892200
+          ],
+          [
+            232817500,
+            55459390,
+            24370080,
+            145152200
+          ]
+        ]
+      },
+      "CRI": {
+        "DMC": [
+          [
+            24021508,
+            0,
+            -63800,
+            4719733,
+            1957240,
+            19166763,
+            114839,
+            2857260,
+            259195,
+            155835,
+            11941
+          ],
+          [
+            24647460,
+            0,
+            -63931,
+            4832975,
+            3010348,
+            19751154,
+            89804,
+            3028514,
+            196227,
+            188936,
+            9913
+          ]
+        ],
+        "RMC": [
+          [
+            25864890,
+            7453444,
+            6951785,
+            29812280
+          ],
+          [
+            26484640,
+            7532885,
+            7574885,
+            31221900
+          ]
+        ]
+      },
+      "ESP": {
+        "DMC": [
+          [
+            188179080,
+            0,
+            110114638,
+            27734133,
+            -10609386,
+            168278887,
+            -2573946,
+            -3069691,
+            -1728274,
+            -11374573,
+            163624
+          ],
+          [
+            188085124,
+            0,
+            101980326,
+            26894129,
+            816081,
+            132032233,
+            -3855596,
+            -618652,
+            -515219,
+            -8522781,
+            150130
+          ]
+        ],
+        "RMC": [
+          [
+            220320700,
+            122087100,
+            84601950,
+            226330800
+          ],
+          [
+            218484900,
+            111776000,
+            88707020,
+            211016000
+          ]
+        ]
+      },
+      "MEX": {
+        "DMC": [
+          [
+            492616307,
+            0,
+            113476765,
+            395885269,
+            -2779126,
+            401961570,
+            4617198,
+            53560173,
+            -5856260,
+            5416633,
+            -2829
+          ],
+          [
+            494735660,
+            0,
+            117347973,
+            411953157,
+            -3462820,
+            399904761,
+            3939508,
+            53139219,
+            -8647829,
+            3602672,
+            -13985
+          ]
+        ],
+        "RMC": [
+          [
+            519179000,
+            262809200,
+            168710300,
+            423581400
+          ],
+          [
+            510748800,
+            271879000,
+            175289300,
+            426413200
+          ]
+        ]
+      },
+      "PER": {
+        "DMC": [
+          [
+            114695456,
+            0,
+            15568601,
+            434329525,
+            4210263,
+            73612298,
+            1093517,
+            2067703,
+            734068,
+            894370,
+            3778
+          ],
+          [
+            116332151,
+            0,
+            16301275,
+            442706131,
+            -704137,
+            77727062,
+            803347,
+            2122039,
+            790244,
+            1061466,
+            4730
+          ]
+        ],
+        "RMC": [
+          [
+            110829300,
+            25182840,
+            65988670,
+            93710720
+          ],
+          [
+            112587100,
+            25589580,
+            70508390,
+            97954620
+          ]
+        ]
+      },
+      "URY": {
+        "DMC": [
+          [
+            59721337,
+            0,
+            2179861,
+            398456,
+            411559,
+            7986500,
+            -1043537,
+            329783,
+            142503,
+            91241,
+            713
+          ],
+          [
+            58136112,
+            0,
+            2057989,
+            299189,
+            561285,
+            2815367,
+            -948222,
+            297549,
+            147341,
+            108391,
+            749
+          ]
+        ],
+        "RMC": [
+          [
+            40448220,
+            4881871,
+            5182267,
+            15321770
+          ],
+          [
+            40383100,
+            4897214,
+            4753369,
+            10513940
+          ]
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "UN SDG API returned only DMC 2020 and no RMC results for tested countries; IRP archive is complete for both measures and both years. This does not establish that newer data do not exist.",
+    "School prior year not verified from same release; annual delta not calculated.",
+    "GDP denominators from WDI table in millions to two decimals; conversion to dollars multiplies by 1e6.",
+    "WGI perceptions and ILO modeled estimates are source-produced estimates, not internal pilot estimates."
+  ],
+  "retrieved_on": "2026-12-18",
+  "results": [
+    {
+      "code": "ARG",
+      "raw": {
+        "life": 77.543,
+        "carbon": 0.14983854093127,
+        "renewable": 9.2,
+        "labor": 73.2163040899767,
+        "internet": 89.66715228,
+        "corruption": 40.2551758,
+        "law": 56.9442574,
+        "school": 10.5,
+        "dmc": 0.6359953051012444,
+        "footprint": 0.5911835864712282
+      },
+      "normalized": {
+        "life": 88.52769230769232,
+        "school": 70,
+        "carbon": 57.169229973232824,
+        "renewable": 9.2,
+        "dmc": 61.124869789165714,
+        "footprint": 62.846299352402355,
+        "labor": 73.2163040899767,
+        "internet": 89.66715228,
+        "corruption": 40.2551758,
+        "law": 56.9442574
+      },
+      "pillars": {
+        "human": 79.3,
+        "climate": 33.2,
+        "circularity": 62,
+        "inclusion": 81.4,
+        "governance": 48.6
+      },
+      "official_index": 56,
+      "coverage_pct": 100,
+      "delta_yoy": null
+    },
+    {
+      "code": "BRA",
+      "raw": {
+        "life": 76.023,
+        "carbon": 0.117963644694435,
+        "renewable": 46.5,
+        "labor": 72.7957912526748,
+        "internet": 84.46347227,
+        "corruption": 40.356213,
+        "law": 50.6314613,
+        "school": 8.7,
+        "dmc": 1.169599021312992,
+        "footprint": 1.0654503263398891
+      },
+      "normalized": {
+        "life": 86.18923076923076,
+        "school": 57.99999999999999,
+        "carbon": 62.90027282590789,
+        "renewable": 46.5,
+        "dmc": 46.091466219173654,
+        "footprint": 48.41559185652576,
+        "labor": 72.7957912526748,
+        "internet": 84.46347227,
+        "corruption": 40.356213,
+        "law": 50.6314613
+      },
+      "pillars": {
+        "human": 72.1,
+        "climate": 54.7,
+        "circularity": 47.3,
+        "inclusion": 78.6,
+        "governance": 45.5
+      },
+      "official_index": 58.6,
+      "coverage_pct": 100,
+      "delta_yoy": null
+    },
+    {
+      "code": "CHL",
+      "raw": {
+        "life": 81.359,
+        "carbon": 0.130087429063361,
+        "renewable": 24.2,
+        "labor": 73.5287166154573,
+        "internet": 95.590243,
+        "corruption": 70.2169619,
+        "law": 69.8440507,
+        "school": 12.2,
+        "dmc": 1.8944347153398202,
+        "footprint": 0.4722848582925187
+      },
+      "normalized": {
+        "life": 94.39846153846153,
+        "school": 81.33333333333333,
+        "carbon": 60.59000809800896,
+        "renewable": 24.2,
+        "dmc": 34.549060467670465,
+        "footprint": 67.92163855843421,
+        "labor": 73.5287166154573,
+        "internet": 95.590243,
+        "corruption": 70.2169619,
+        "law": 69.8440507
+      },
+      "pillars": {
+        "human": 87.9,
+        "climate": 42.4,
+        "circularity": 51.2,
+        "inclusion": 84.6,
+        "governance": 70
+      },
+      "official_index": 64,
+      "coverage_pct": 100,
+      "delta_yoy": null
+    },
+    {
+      "code": "COL",
+      "raw": {
+        "life": 77.913,
+        "carbon": 0.0972740788390238,
+        "renewable": 29.7,
+        "labor": 68.2009142072027,
+        "internet": 79.34543299,
+        "corruption": 41.8189955,
+        "law": 48.2793409,
+        "school": 9.5,
+        "dmc": 0.46269420692680513,
+        "footprint": 0.5290987504162702
+      },
+      "normalized": {
+        "life": 89.09692307692308,
+        "school": 63.33333333333333,
+        "carbon": 67.27798157884514,
+        "renewable": 29.7,
+        "dmc": 68.36698985094436,
+        "footprint": 65.39799994786259,
+        "labor": 68.2009142072027,
+        "internet": 79.34543299,
+        "corruption": 41.8189955,
+        "law": 48.2793409
+      },
+      "pillars": {
+        "human": 76.2,
+        "climate": 48.5,
+        "circularity": 66.9,
+        "inclusion": 73.8,
+        "governance": 45
+      },
+      "official_index": 59.7,
+      "coverage_pct": 100,
+      "delta_yoy": null
+    },
+    {
+      "code": "CRI",
+      "raw": {
+        "life": 80.996,
+        "carbon": 0.0597560055774536,
+        "renewable": 34.2,
+        "labor": 65.9628451019179,
+        "internet": 87.85528605,
+        "corruption": 62.0398333,
+        "law": 68.5642581,
+        "school": 9.4,
+        "dmc": 0.47407571605000065,
+        "footprint": 0.6198353094362276
+      },
+      "normalized": {
+        "life": 93.83999999999999,
+        "school": 62.66666666666667,
+        "carbon": 76.99533242951888,
+        "renewable": 34.2,
+        "dmc": 67.83912041368166,
+        "footprint": 61.73467106035879,
+        "labor": 65.9628451019179,
+        "internet": 87.85528605,
+        "corruption": 62.0398333,
+        "law": 68.5642581
+      },
+      "pillars": {
+        "human": 78.3,
+        "climate": 55.6,
+        "circularity": 64.8,
+        "inclusion": 76.9,
+        "governance": 65.3
+      },
+      "official_index": 67.1,
+      "coverage_pct": 100,
+      "delta_yoy": null
+    },
+    {
+      "code": "ESP",
+      "raw": {
+        "life": 83.8878048780488,
+        "carbon": 0.092868209408302,
+        "renewable": 19,
+        "labor": 84.8867105897477,
+        "internet": 95.7574516,
+        "corruption": 61.2051538,
+        "law": 72.9583349,
+        "school": 11,
+        "dmc": 0.19751458178130488,
+        "footprint": 0.28510073327608004
+      },
+      "normalized": {
+        "life": 98.28893058161353,
+        "school": 73.33333333333333,
+        "carbon": 68.29010236518029,
+        "renewable": 19,
+        "dmc": 83.5062900455457,
+        "footprint": 77.81491163348116,
+        "labor": 84.8867105897477,
+        "internet": 95.7574516,
+        "corruption": 61.2051538,
+        "law": 72.9583349
+      },
+      "pillars": {
+        "human": 85.8,
+        "climate": 43.6,
+        "circularity": 80.7,
+        "inclusion": 90.3,
+        "governance": 67.1
+      },
+      "official_index": 69.1,
+      "coverage_pct": 100,
+      "delta_yoy": null
+    },
+    {
+      "code": "MEX",
+      "raw": {
+        "life": 75.264,
+        "carbon": 0.165355172798726,
+        "renewable": 13,
+        "labor": 61.5330748382244,
+        "internet": 83.12233799,
+        "corruption": 29.0321107,
+        "law": 39.383057,
+        "school": 9.8,
+        "dmc": 0.5394590437737719,
+        "footprint": 0.5071581351167118
+      },
+      "normalized": {
+        "life": 85.02153846153846,
+        "school": 65.33333333333334,
+        "carbon": 54.74125313949774,
+        "renewable": 13,
+        "dmc": 64.95788270850244,
+        "footprint": 66.35003830719872,
+        "labor": 61.5330748382244,
+        "internet": 83.12233799,
+        "corruption": 29.0321107,
+        "law": 39.383057
+      },
+      "pillars": {
+        "human": 75.2,
+        "climate": 33.9,
+        "circularity": 65.7,
+        "inclusion": 72.3,
+        "governance": 34.2
+      },
+      "official_index": 51.2,
+      "coverage_pct": 100,
+      "delta_yoy": null
+    },
+    {
+      "code": "PER",
+      "raw": {
+        "life": 77.941,
+        "carbon": 0.128860104312009,
+        "renewable": 30.6,
+        "labor": 80.4303202670953,
+        "internet": 81.95705992,
+        "corruption": 32.8069534,
+        "law": 47.7804439,
+        "school": 9.7,
+        "dmc": 1.3097999055277583,
+        "footprint": 0.6111848373387434
+      },
+      "normalized": {
+        "life": 89.14000000000001,
+        "school": 64.66666666666666,
+        "carbon": 60.81613347973891,
+        "renewable": 30.6,
+        "dmc": 43.29379344101728,
+        "footprint": 62.06612530265235,
+        "labor": 80.4303202670953,
+        "internet": 81.95705992,
+        "corruption": 32.8069534,
+        "law": 47.7804439
+      },
+      "pillars": {
+        "human": 76.9,
+        "climate": 45.7,
+        "circularity": 52.7,
+        "inclusion": 81.2,
+        "governance": 40.3
+      },
+      "official_index": 56.7,
+      "coverage_pct": 100,
+      "delta_yoy": null
+    },
+    {
+      "code": "URY",
+      "raw": {
+        "life": 78.287,
+        "carbon": 0.0798634838574184,
+        "renewable": 57.8,
+        "labor": 78.0051499339228,
+        "internet": 91.99109007,
+        "corruption": 79.4342553,
+        "law": 74.1123676,
+        "school": 9.9,
+        "dmc": 0.6226038983420247,
+        "footprint": 0.593883272196756
+      },
+      "normalized": {
+        "life": 89.67230769230771,
+        "school": 66,
+        "carbon": 71.46341396289259,
+        "renewable": 57.8,
+        "dmc": 61.6293354787203,
+        "footprint": 62.739851621741316,
+        "labor": 78.0051499339228,
+        "internet": 91.99109007,
+        "corruption": 79.4342553,
+        "law": 74.1123676
+      },
+      "pillars": {
+        "human": 77.8,
+        "climate": 64.6,
+        "circularity": 62.2,
+        "inclusion": 85,
+        "governance": 76.8
+      },
+      "official_index": 72.9,
+      "coverage_pct": 100,
+      "delta_yoy": null
+    }
+  ]
+}
