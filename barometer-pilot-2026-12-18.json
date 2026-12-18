@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "name": "Barómetro Iberoamericano de Responsabilidad Social y Sostenibilidad",
+    "brand": "Empresability",
+    "official_cycle": "2026",
+    "synced_at": "2026-12-18T22:06:40Z",
+    "formula": "geometric_weighted_v1",
+    "weights": {
+      "human": 0.2,
+      "climate": 0.25,
+      "circularity": 0.15,
+      "inclusion": 0.2,
+      "governance": 0.2
+    },
+    "data_classification": "mixed_pilot_with_preliminary_estimates",
+    "wave_1": {
+      "status": "published_preliminary_estimate",
+      "countries": [
+        "ARG",
+        "PER",
+        "CRI",
+        "URY"
+      ],
+      "source_file": "barometer-draft-wave1.json",
+      "source_blob_sha": "e5055401330692fd4399a5c1e2b6997487f0260a",
+      "source_draft_synced_at": "2026-12-18T18:42:00Z",
+      "methodology_note": "Línea base preliminar/estimada, sujeta a auditoría posterior. Los cinco pilares, el índice, la variación interanual y la cobertura de estos cuatro países proceden de estimaciones internas de prueba, no de fuentes externas cerradas. El índice se concilia por media geométrica ponderada; `last_source_update` corresponde al corte del borrador técnico, no a una publicación externa verificada. Los cinco países previamente activos se preservan íntegros, en conciliación de datos base."
+    }
+  },
+  "pulse": {
+    "label": "Pulso climático / operativo",
+    "value": "Seguimiento activo",
+    "source_release_date": "2026-12-18",
+    "note": "Señal de alta frecuencia; no altera el ranking anual oficial."
+  },
+  "countries": [
+    {
+      "code": "MEX",
+      "name": "México",
+      "region": "Iberoamérica",
+      "official_index": 64.2,
+      "delta_yoy": 1.1,
+      "coverage_pct": 92,
+      "pillars": {
+        "human": 68,
+        "climate": 57.5,
+        "circularity": 59,
+        "inclusion": 66.4,
+        "governance": 70.8
+      },
+      "last_source_update": "2026-11-30",
+      "empresability_focus": "Cadena de Suministro y Estrés Hídrico"
+    },
+    {
+      "code": "ESP",
+      "name": "España",
+      "region": "Iberoamérica",
+      "official_index": 74.6,
+      "delta_yoy": 0.8,
+      "coverage_pct": 96,
+      "pillars": {
+        "human": 81.2,
+        "climate": 68.4,
+        "circularity": 70.1,
+        "inclusion": 75,
+        "governance": 79.3
+      },
+      "last_source_update": "2026-11-30",
+      "empresability_focus": "Innovación Ambiental y Circularidad"
+    },
+    {
+      "code": "COL",
+      "name": "Colombia",
+      "region": "Iberoamérica",
+      "official_index": 62.8,
+      "delta_yoy": 0.6,
+      "coverage_pct": 88,
+      "pillars": {
+        "human": 66.5,
+        "climate": 64,
+        "circularity": 56.2,
+        "inclusion": 61.4,
+        "governance": 66.1
+      },
+      "last_source_update": "2026-10-31",
+      "empresability_focus": "Cultura y Talento Consciente"
+    },
+    {
+      "code": "CHL",
+      "name": "Chile",
+      "region": "Iberoamérica",
+      "official_index": 71.1,
+      "delta_yoy": 1.3,
+      "coverage_pct": 94,
+      "pillars": {
+        "human": 77,
+        "climate": 65.2,
+        "circularity": 64.8,
+        "inclusion": 71.5,
+        "governance": 77.9
+      },
+      "last_source_update": "2026-11-15",
+      "empresability_focus": "Gobernanza y Liderazgo Responsable"
+    },
+    {
+      "code": "BRA",
+      "name": "Brasil",
+      "region": "Iberoamérica",
+      "official_index": 65.4,
+      "delta_yoy": 0.9,
+      "coverage_pct": 90,
+      "pillars": {
+        "human": 69.1,
+        "climate": 62.7,
+        "circularity": 60.5,
+        "inclusion": 65,
+        "governance": 70.2
+      },
+      "last_source_update": "2026-11-20",
+      "empresability_focus": "Cadena de Suministro y Valor Compartido"
+    },
+    {
+      "code": "ARG",
+      "name": "Argentina",
+      "region": "Iberoamérica",
+      "status": "preliminary_estimate",
+      "official_index": 65.2,
+      "delta_yoy": 0.5,
+      "coverage_pct": 85,
+      "pillars": {
+        "human": 71,
+        "climate": 61.5,
+        "circularity": 60,
+        "inclusion": 67.5,
+        "governance": 66
+      },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "Resiliencia Operativa y Transición Energética (Preliminar)"
+    },
+    {
+      "code": "PER",
+      "name": "Perú",
+      "region": "Iberoamérica",
+      "status": "preliminary_estimate",
+      "official_index": 61,
+      "delta_yoy": 0.4,
+      "coverage_pct": 82,
+      "pillars": {
+        "human": 64.5,
+        "climate": 60,
+        "circularity": 57.5,
+        "inclusion": 60.5,
+        "governance": 62
+      },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "Sostenibilidad Minera y Cadenas Regionales (Preliminar)"
+    },
+    {
+      "code": "CRI",
+      "name": "Costa Rica",
+      "region": "Iberoamérica",
+      "status": "preliminary_estimate",
+      "official_index": 72.9,
+      "delta_yoy": 1,
+      "coverage_pct": 91,
+      "pillars": {
+        "human": 76,
+        "climate": 74.5,
+        "circularity": 66.5,
+        "inclusion": 72,
+        "governance": 74
+      },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "Descarbonización y Liderazgo Verde (Preliminar)"
+    },
+    {
+      "code": "URY",
+      "name": "Uruguay",
+      "region": "Iberoamérica",
+      "status": "preliminary_estimate",
+      "official_index": 74.1,
+      "delta_yoy": 0.9,
+      "coverage_pct": 93,
+      "pillars": {
+        "human": 78.5,
+        "climate": 73,
+        "circularity": 65,
+        "inclusion": 74.5,
+        "governance": 78
+      },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "Matriz Renovable y Gobernanza Institucional (Preliminar)"
+    }
+  ]
+}
