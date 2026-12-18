@@ -104,6 +104,78 @@
       },
       "last_source_update": "2026-11-20",
       "empresability_focus": "Cadena de Suministro y Valor Compartido"
+    },
+    {
+      "code": "ARG",
+      "name": "Argentina",
+      "region": "Iberoamérica",
+      "status": "pending_wave_1",
+      "official_index": null,
+      "delta_yoy": null,
+      "coverage_pct": 0,
+      "pillars": {
+        "human": null,
+        "climate": null,
+        "circularity": null,
+        "inclusion": null,
+        "governance": null
+      },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "En incorporación (Ola 1)"
+    },
+    {
+      "code": "PER",
+      "name": "Perú",
+      "region": "Iberoamérica",
+      "status": "pending_wave_1",
+      "official_index": null,
+      "delta_yoy": null,
+      "coverage_pct": 0,
+      "pillars": {
+        "human": null,
+        "climate": null,
+        "circularity": null,
+        "inclusion": null,
+        "governance": null
+      },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "En incorporación (Ola 1)"
+    },
+    {
+      "code": "CRI",
+      "name": "Costa Rica",
+      "region": "Iberoamérica",
+      "status": "pending_wave_1",
+      "official_index": null,
+      "delta_yoy": null,
+      "coverage_pct": 0,
+      "pillars": {
+        "human": null,
+        "climate": null,
+        "circularity": null,
+        "inclusion": null,
+        "governance": null
+      },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "En incorporación (Ola 1)"
+    },
+    {
+      "code": "URY",
+      "name": "Uruguay",
+      "region": "Iberoamérica",
+      "status": "pending_wave_1",
+      "official_index": null,
+      "delta_yoy": null,
+      "coverage_pct": 0,
+      "pillars": {
+        "human": null,
+        "climate": null,
+        "circularity": null,
+        "inclusion": null,
+        "governance": null
+      },
+      "last_source_update": "2026-12-18",
+      "empresability_focus": "En incorporación (Ola 1)"
     }
   ]
 }
