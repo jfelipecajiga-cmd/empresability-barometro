@@ -1,0 +1,115 @@
+name: Update Barometer Feed
+
+on:
+  schedule:
+    - cron: "0 6 * * *"      # Pulso diario (06:00 UTC)
+    - cron: "0 8 1 * *"      # Revisión mensual de fuentes medias
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "pulse | monthly | annual_snapshot"
+        required: true
+        default: "pulse"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: barometer-etl
+  cancel-in-progress: false
+
+jobs:
+  sync-barometer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run ETL with validation and circuit breakers
+        env:
+          RUN_MODE: ${{ github.event.inputs.mode || 'pulse' }}
+        run: |
+          python - <<'EOF'
+          import json, os, re, sys, datetime, urllib.request, urllib.error
+
+          PATH = "barometer-latest.json"
+          mode = os.environ["RUN_MODE"]
+
+          with open(PATH, "r", encoding="utf-8") as f:
+              data = json.load(f)
+
+          # 1. Validación estructural base
+          weights = data["meta"]["weights"]
+          if abs(sum(weights.values()) - 1.0) > 1e-6:
+              raise ValueError("La suma de ponderaciones no es 1.0")
+          if len(data.get("countries", [])) < 5:
+              raise ValueError("Cobertura de países incompleta")
+
+          before = json.dumps(data, sort_keys=True, ensure_ascii=False)
+          now_utc = datetime.datetime.now(datetime.timezone.utc)
+          today_str = now_utc.strftime("%Y-%m-%d")
+
+          # 2. Ejemplo de conector de pulso con timeout y fallback
+          def fetch_pulse_signal():
+              # Sustituye por tu endpoint/API pública auditada; si falla, levanta excepción
+              url = os.environ.get("PULSE_SOURCE_URL", "").strip()
+              if not url:
+                  return None
+              req = urllib.request.Request(url, headers={"User-Agent": "EmpresabilityBarometer/1.0"})
+              with urllib.request.urlopen(req, timeout=10) as resp:
+                  if resp.status != 200:
+                      raise RuntimeError(f"HTTP {resp.status}")
+                  return json.loads(resp.read().decode("utf-8"))
+
+          changed = False
+          try:
+              pulse_payload = fetch_pulse_signal()
+              if pulse_payload:
+                  rel_date = str(pulse_payload.get("source_release_date", ""))
+                  if re.fullmatch(r"\d{4}-\d{2}-\d{2}", rel_date):
+                      if rel_date != data["pulse"]["source_release_date"]:
+                          data["pulse"]["source_release_date"] = rel_date
+                          changed = True
+                  if pulse_payload.get("value") and pulse_payload["value"] != data["pulse"]["value"]:
+                      data["pulse"]["value"] = pulse_payload["value"]
+                      changed = True
+          except Exception as exc:
+              # Circuit breaker: no tumba el workflow ni corrompe el JSON vigente
+              print(f"::warning::Pulso en verificación (se conserva último corte): {exc}")
+
+          # 3. Snapshot anual opcional antes de cambios mayores
+          if mode == "annual_snapshot":
+              snap_name = f"barometer-{data['meta']['official_cycle']}.json"
+              with open(snap_name, "w", encoding="utf-8") as sf:
+                  json.dump(data, sf, indent=2, ensure_ascii=False)
+                  sf.write("\n")
+              print(f"Snapshot creado: {snap_name}")
+
+          after_candidate = json.dumps(data, sort_keys=True, ensure_ascii=False)
+          if changed or mode == "annual_snapshot":
+              data["meta"]["synced_at"] = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+              with open(PATH, "w", encoding="utf-8") as f:
+                  json.dump(data, f, indent=2, ensure_ascii=False)
+                  f.write("\n")
+              print("barometer-latest.json actualizado.")
+          else:
+              print("Sin cambios válidos en fuentes; se preserva synced_at y el JSON actual.")
+          EOF
+
+      - name: Commit if modified
+        run: |
+          if git diff --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "empresability-bot"
+          git config user.email "bot@empresability.org"
+          git add barometer-latest.json barometer-*.json 2>/dev/null || git add barometer-latest.json
+          git commit -m "chore(barometer): sync feed (${{ github.event.inputs.mode || 'scheduled' }})"
+          git push
