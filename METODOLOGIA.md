@@ -1,4 +1,4 @@
-# Metodología — Barómetro Mundial de Responsabilidad Social y Sostenibilidad
+# Metodología — Barómetro Iberoamericano de Responsabilidad Social y Sostenibilidad
 
 - **Naturaleza:** Observatorio / referencia de contexto (no es un diagnóstico empresarial, certificación ni aval oficial de gobiernos u organismos multilaterales).
 - **Ruta pública:** https://empresability.org/diagnosticos/barometro
