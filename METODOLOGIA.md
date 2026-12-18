@@ -28,5 +28,12 @@ El índice se organiza en cinco dimensiones con escala de 0 a 100:
 
 ## 4. Alcance piloto, limitaciones y conciliación
 
-- **Cobertura actual:** Piloto regional con 5 países de Iberoamérica (España, Chile, Brasil, México y Colombia). El alcance mundial se ampliará conforme la fuente incorpore otras regiones.
+- **Cobertura actual:** Piloto regional con 9 países de Iberoamérica: España, Chile, Brasil, México y Colombia (corte inicial preservado), más Argentina, Perú, Costa Rica y Uruguay (Ola 1, estimación preliminar). El índice y promedio regional incluyen esas cuatro estimaciones, identificadas en cada fila.
 - **Estado de conciliación:** Los valores del índice compuesto en el corte inicial se encuentran en proceso de conciliación frente al recálculo directo de la media geométrica ponderada de los 5 pilares, preservando los datos originales sin alteración hasta completar la auditoría de fuentes.
+
+## 5. Ola 1 — incorporación preliminar (18 de diciembre de 2026)
+
+- **Clasificación:** línea base preliminar estimada, sujeta a auditoría posterior; no representa datos nacionales oficiales ni fuentes externas cerradas. El archivo técnico `barometer-draft-wave1.json` conserva el borrador, con sus cinco pilares, variación interanual y cobertura estimadas. La fecha `last_source_update` de estos cuatro países indica el corte del borrador, no una publicación externa comprobada.
+- **Conciliación:** se calcula `exp(Σ wᵢ ln(pᵢ))` con los pesos de `meta.weights` y se redondea a un decimal. Argentina 65,2; Perú 61,0; Costa Rica 72,9; Uruguay 74,1. El promedio aritmético de los nueve índices publicados es 67,9, incluyendo estimaciones.
+- **Trazabilidad:** el feed activo conserva los cinco países iniciales sin cambios, identifica los cuatro nuevos con `status: "preliminary_estimate"` y declara el origen y clasificación en `meta.wave_1`. La validación matemática no equivale a una auditoría empírica de fuentes.
+- **Aislamiento:** `?draft=wave1` sigue siendo una vista de borrador no oficial, no enlazada e instruida para no indexar; no es el feed activo. No debe interpretarse como control de acceso.

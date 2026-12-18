@@ -3,7 +3,7 @@
     "name": "Barómetro Iberoamericano de Responsabilidad Social y Sostenibilidad",
     "brand": "Empresability",
     "official_cycle": "2026",
-    "synced_at": "2026-12-18T15:45:00Z",
+    "synced_at": "2026-12-18T22:06:40Z",
     "formula": "geometric_weighted_v1",
     "weights": {
       "human": 0.2,
@@ -11,6 +11,20 @@
       "circularity": 0.15,
       "inclusion": 0.2,
       "governance": 0.2
+    },
+    "data_classification": "mixed_pilot_with_preliminary_estimates",
+    "wave_1": {
+      "status": "published_preliminary_estimate",
+      "countries": [
+        "ARG",
+        "PER",
+        "CRI",
+        "URY"
+      ],
+      "source_file": "barometer-draft-wave1.json",
+      "source_blob_sha": "e5055401330692fd4399a5c1e2b6997487f0260a",
+      "source_draft_synced_at": "2026-12-18T18:42:00Z",
+      "methodology_note": "Línea base preliminar/estimada, sujeta a auditoría posterior. Los cinco pilares, el índice, la variación interanual y la cobertura de estos cuatro países proceden de estimaciones internas de prueba, no de fuentes externas cerradas. El índice se concilia por media geométrica ponderada; `last_source_update` corresponde al corte del borrador técnico, no a una publicación externa verificada. Los cinco países previamente activos se preservan íntegros, en conciliación de datos base."
     }
   },
   "pulse": {
@@ -109,73 +123,73 @@
       "code": "ARG",
       "name": "Argentina",
       "region": "Iberoamérica",
-      "status": "pending_wave_1",
-      "official_index": null,
-      "delta_yoy": null,
-      "coverage_pct": 0,
+      "status": "preliminary_estimate",
+      "official_index": 65.2,
+      "delta_yoy": 0.5,
+      "coverage_pct": 85,
       "pillars": {
-        "human": null,
-        "climate": null,
-        "circularity": null,
-        "inclusion": null,
-        "governance": null
+        "human": 71,
+        "climate": 61.5,
+        "circularity": 60,
+        "inclusion": 67.5,
+        "governance": 66
       },
       "last_source_update": "2026-12-18",
-      "empresability_focus": "En incorporación (Ola 1)"
+      "empresability_focus": "Resiliencia Operativa y Transición Energética (Preliminar)"
     },
     {
       "code": "PER",
       "name": "Perú",
       "region": "Iberoamérica",
-      "status": "pending_wave_1",
-      "official_index": null,
-      "delta_yoy": null,
-      "coverage_pct": 0,
+      "status": "preliminary_estimate",
+      "official_index": 61,
+      "delta_yoy": 0.4,
+      "coverage_pct": 82,
       "pillars": {
-        "human": null,
-        "climate": null,
-        "circularity": null,
-        "inclusion": null,
-        "governance": null
+        "human": 64.5,
+        "climate": 60,
+        "circularity": 57.5,
+        "inclusion": 60.5,
+        "governance": 62
       },
       "last_source_update": "2026-12-18",
-      "empresability_focus": "En incorporación (Ola 1)"
+      "empresability_focus": "Sostenibilidad Minera y Cadenas Regionales (Preliminar)"
     },
     {
       "code": "CRI",
       "name": "Costa Rica",
       "region": "Iberoamérica",
-      "status": "pending_wave_1",
-      "official_index": null,
-      "delta_yoy": null,
-      "coverage_pct": 0,
+      "status": "preliminary_estimate",
+      "official_index": 72.9,
+      "delta_yoy": 1,
+      "coverage_pct": 91,
       "pillars": {
-        "human": null,
-        "climate": null,
-        "circularity": null,
-        "inclusion": null,
-        "governance": null
+        "human": 76,
+        "climate": 74.5,
+        "circularity": 66.5,
+        "inclusion": 72,
+        "governance": 74
       },
       "last_source_update": "2026-12-18",
-      "empresability_focus": "En incorporación (Ola 1)"
+      "empresability_focus": "Descarbonización y Liderazgo Verde (Preliminar)"
     },
     {
       "code": "URY",
       "name": "Uruguay",
       "region": "Iberoamérica",
-      "status": "pending_wave_1",
-      "official_index": null,
-      "delta_yoy": null,
-      "coverage_pct": 0,
+      "status": "preliminary_estimate",
+      "official_index": 74.1,
+      "delta_yoy": 0.9,
+      "coverage_pct": 93,
       "pillars": {
-        "human": null,
-        "climate": null,
-        "circularity": null,
-        "inclusion": null,
-        "governance": null
+        "human": 78.5,
+        "climate": 73,
+        "circularity": 65,
+        "inclusion": 74.5,
+        "governance": 78
       },
       "last_source_update": "2026-12-18",
-      "empresability_focus": "En incorporación (Ola 1)"
+      "empresability_focus": "Matriz Renovable y Gobernanza Institucional (Preliminar)"
     }
   ]
 }
