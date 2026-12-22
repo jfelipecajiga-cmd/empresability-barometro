@@ -1,0 +1,33 @@
+name: Validate context pulse (candidate only)
+on:
+  push:
+    branches: ["feat/pulso-climatico-v1"]
+    paths:
+      - "pulse/**"
+      - ".github/workflows/test-context-pulse.yml"
+permissions:
+  contents: read
+concurrency:
+  group: context-pulse-candidate
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Unit and contract tests
+        run: |
+          python -m unittest discover -s pulse -v
+          node pulse/test-card.mjs
+      - name: Real source smoke test (no publication)
+        run: |
+          python pulse/refresh.py --output "$RUNNER_TEMP/pulse-latest.json"
+          python -c 'import json,os; d=json.load(open(os.path.join(os.environ["RUNNER_TEMP"],"pulse-latest.json"))); assert d["provenance"]=="direct_source_fetch" and d["affects_index"] is False; print("Valid independent context signal")'
+      - name: Ensure existing index is untouched
+        run: git diff --exit-code -- barometer-latest.json .github/workflows/update-barometer.yml
