@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Vista de prueba del Pulso Vivo · Barómetro Empresability</title>
+<style>body{font-family:system-ui,sans-serif;background:#f5f7fb;color:#172441;margin:0}main{max-width:900px;margin:40px auto;padding:0 20px}h1{font-size:clamp(1.6rem,4vw,2.1rem);font-weight:750;color:#062abb;line-height:1.2}header{margin-bottom:20px}header p{font-size:.9rem}a{color:#062abb}</style>
+</head>
+<body><main><header><p>Vista de prueba · no publicada</p><h1>Pulso Vivo del Barómetro</h1><p>Componente aislado; no reemplaza el índice de nueve países ni las estimaciones existentes.</p></header><div id="pulse-preview"></div></main>
+<script type="module">
+import {mountPulse} from "./pulse-card.mjs";
+mountPulse(document.getElementById("pulse-preview"),"./preview-data.json",{preview:true});
+</script></body></html>
