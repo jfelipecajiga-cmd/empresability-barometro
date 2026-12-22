@@ -1,0 +1,31 @@
+name: Update independent context pulse
+on:
+  schedule:
+    - cron: "17 16 * * *" # 10:17 CDMX; daily verification, not realtime
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: context-pulse-production
+  cancel-in-progress: false
+jobs:
+  update:
+    # Inactive in the candidate branch. Only main may start publication.
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Validate adapter and isolated publication
+        run: python -m unittest discover -s pulse -v
+      - name: Retrieve and validate full C3S source
+        run: python pulse/refresh.py --output "$RUNNER_TEMP/pulse-latest.json"
+      - name: Publish independent data branch, non-force push
+        run: python pulse/publish.py "$RUNNER_TEMP/pulse-latest.json"
