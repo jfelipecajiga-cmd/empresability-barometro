@@ -7,21 +7,16 @@
   "affects_index": false,
   "source": "Copernicus Climate Change Service (C3S) / ECMWF · ERA5 Climate Pulse",
   "source_url": "https://sites.ecmwf.int/data/climatepulse/data/series/era5_daily_series_2t_global.csv",
-  "source_updated_on": "2026-12-31",
-  "observed_on": "2026-12-29",
-  "retrieved_at": "2026-12-31T17:02:13Z",
+  "source_updated_on": "2027-01-01",
+  "observed_on": "2026-12-30",
+  "retrieved_at": "2027-01-01T16:58:28Z",
   "producer_status": "preliminary",
-  "value": 1.148,
-  "temperature": 13.653,
-  "reference_temperature": 12.505,
-  "mean_7d": 1.005,
+  "value": 1.166,
+  "temperature": 13.663,
+  "reference_temperature": 12.496,
+  "mean_7d": 1.054,
   "mean_7d_status": "preliminary",
   "window": [
-    {
-      "date": "2026-12-23",
-      "anomaly": 0.826,
-      "status": "final"
-    },
     {
       "date": "2026-12-24",
       "anomaly": 0.86,
@@ -49,12 +44,17 @@
     },
     {
       "date": "2026-12-29",
-      "anomaly": 1.148,
+      "anomaly": 1.153,
+      "status": "final"
+    },
+    {
+      "date": "2026-12-30",
+      "anomaly": 1.166,
       "status": "preliminary"
     }
   ],
   "provenance": "direct_source_fetch",
-  "source_bytes_sha256": "8e0184746d73dbccafec0629cc18b52bfd7bccc9ed034ad136c05ce56ade27c7",
+  "source_bytes_sha256": "4ef90008d949c393cde536c99e04ff35f7ab0b2162976d4eebace2f58d8cd22b",
   "source_hash_scope": "full_csv",
   "max_age_days": 7
 }
